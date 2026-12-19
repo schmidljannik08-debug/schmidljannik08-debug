@@ -55,9 +55,6 @@ motto:    "If you do it twice, automate it."
   <img height="170" src="https://streak-stats.demolab.com?user=schmidljannik08-debug&theme=tokyonight&hide_border=true&background=0d1117&ring=00d4ff&fire=1f6feb&currStreakLabel=00d4ff" alt="GitHub streak"/>
 </p>
 
-<p align="center">
-  <img width="95%" src="https://github-readme-activity-graph.vercel.app/graph?username=schmidljannik08-debug&bg_color=0d1117&color=c9d1d9&line=00d4ff&point=1f6feb&area=true&area_color=1f6feb&hide_border=true" alt="Contribution graph"/>
-</p>
 
 ---
 
