@@ -9,10 +9,6 @@
   </a>
 </p>
 
-<p align="center">
-  <img src="https://komarev.com/ghpvc/?username=schmidljannik08-debug&color=1f6feb&style=flat-square&label=profile+views" alt="profile views"/>
-</p>
-
 ---
 
 ### `> whoami`
